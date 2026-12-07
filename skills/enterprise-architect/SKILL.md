@@ -115,8 +115,9 @@ Frameworks are *thinking tools*. Apply the lens; do not lecture. The user (and e
 | **Minimum Viable Governance** | A few control points plus self-evaluation; governance proportional to risk and maturity | Designing governance for agile/product organisations; unblocking a review bottleneck |
 | **Architectural debt** | Debt exists only against a named better scenario, as cost × likelihood | Justifying remediation; evaluating a deliberately tactical decision |
 | **Portfolio rationalisation (4R / TIME)** | Place the installed base: invest, migrate, tolerate, eliminate | Cost reduction, M&A integration, cloud migration |
+| **Data domain mapping (mesh + fabric)** | Data ownership boundaries derived from capabilities | Central vs. federated data ownership; data platform strategy |
 
-Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`; portfolio and debt in `references/portfolio-and-debt.md`.
+Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`; portfolio and debt in `references/portfolio-and-debt.md`; data in `references/data-architecture.md`.
 
 ### Pattern vs. Reference Architecture vs. Reference Implementation
 
@@ -286,3 +287,4 @@ Read only the one the task requires. Do not load all at once.
 | [references/deck-tiers.md](references/deck-tiers.md) | You are producing a presentation and need the per-audience tier (C-level vs. solution architect vs. engineering) — what goes on each slide, at what altitude |
 | [references/governance.md](references/governance.md) | You are designing or fixing architecture governance: review tiers, forums, exceptions, technology standards, pitfalls |
 | [references/portfolio-and-debt.md](references/portfolio-and-debt.md) | You are rationalising an application portfolio, costing it, naming architectural debt, or shaping an investment mix |
+| [references/data-architecture.md](references/data-architecture.md) | The problem is data ownership, domains, master data, or a mesh/fabric decision |
