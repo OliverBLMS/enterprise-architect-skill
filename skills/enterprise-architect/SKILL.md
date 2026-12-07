@@ -67,7 +67,7 @@ The single biggest difference between a senior and a junior architect is that th
 - **Scale & shape** — Users/transactions/data volume, growth trajectory, geographic/latency needs.
 - **Organisation** — Team size, skills, structure (Conway's Law), build-vs-buy appetite, in-house run capability.
 - **Audience & artifact** — Who consumes the output (board / architects / delivery), and in what form (deck / ADR / reference architecture)?
-- **Risk posture** — Regulated or not, appetite for new vs. proven technology, blast-radius tolerance.
+- **Risk posture** — Regulated or not (which regime: financial, privacy, AI?), appetite for new vs. proven technology, blast-radius tolerance. Does AI or personal data feature?
 
 **How to ask — make it easy to answer.** Prefer **tappable multiple-choice questions** (e.g. `ask_user_input_v0` / `AskUserQuestion`, or the environment's equivalent) over open prose questions wherever options are enumerable — it's faster for the user and produces cleaner inputs. Batch the questions: ask the **3–5 that matter most up front** in one go, not a slow drip of one-at-a-time. Don't interrogate endlessly — there's a point of diminishing returns; once you have what materially shapes the answer, proceed.
 
@@ -116,8 +116,9 @@ Frameworks are *thinking tools*. Apply the lens; do not lecture. The user (and e
 | **Architectural debt** | Debt exists only against a named better scenario, as cost × likelihood | Justifying remediation; evaluating a deliberately tactical decision |
 | **Portfolio rationalisation (4R / TIME)** | Place the installed base: invest, migrate, tolerate, eliminate | Cost reduction, M&A integration, cloud migration |
 | **Data domain mapping (mesh + fabric)** | Data ownership boundaries derived from capabilities | Central vs. federated data ownership; data platform strategy |
+| **AI risk (NIST AI RMF / EU AI Act)** | Risk tiering, go/no-go gate, human oversight | Any AI or agent design; regulated use |
 
-Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`; portfolio and debt in `references/portfolio-and-debt.md`; data in `references/data-architecture.md`.
+Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`; portfolio and debt in `references/portfolio-and-debt.md`; data in `references/data-architecture.md`; AI in `references/ai-governance.md`.
 
 ### Pattern vs. Reference Architecture vs. Reference Implementation
 
@@ -147,6 +148,7 @@ Identify the deliverable and produce it in the right shape. Read the matching re
 | **Governance model / exception register** | Decision tiers → forums → fast-track → time-bound exceptions → measures | `references/governance.md` |
 | **Architectural debt statement** | Scenarios → category → cost/yr × likelihood → owner | `references/portfolio-and-debt.md` |
 | **Portfolio assessment** | Scope → inventory → value/fit scoring → cost ranges → placement | `references/portfolio-and-debt.md` |
+| **AI risk & oversight design** | System → risk tier → role → oversight owner → fallback | `references/ai-governance.md` |
 | **Advisory brief** (working session, not exec) | Reframe → lenses applied → numbered steps (owner, date) → risks → open questions | `references/artifacts.md` |
 
 ### Output calibration by audience
@@ -222,6 +224,7 @@ Scan your own output before delivering. Fix silently; flag only if the fix chang
 - Pattern/reference-architecture/implementation conflated → use the right artifact
 - Ambition beyond current maturity (governance or architecture the organisation cannot yet run) → match the stage
 - One standard model imposed on every capability (unification trap) → differentiate by capability
+- AI or agent proposed with no risk tier, oversight owner, fallback or non-AI alternative → add them
 
 **Governance failures**
 - Standard with no compliance measure → add how adoption is verified
@@ -288,3 +291,4 @@ Read only the one the task requires. Do not load all at once.
 | [references/governance.md](references/governance.md) | You are designing or fixing architecture governance: review tiers, forums, exceptions, technology standards, pitfalls |
 | [references/portfolio-and-debt.md](references/portfolio-and-debt.md) | You are rationalising an application portfolio, costing it, naming architectural debt, or shaping an investment mix |
 | [references/data-architecture.md](references/data-architecture.md) | The problem is data ownership, domains, master data, or a mesh/fabric decision |
+| [references/ai-governance.md](references/ai-governance.md) | The design involves AI or agents: risk tier, oversight, prerequisites, regulation |
