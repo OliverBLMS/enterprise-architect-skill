@@ -18,7 +18,7 @@ If a slide doesn't help answer one of those, it doesn't belong in an executive d
 
 ## Deck construction rules
 
-- **6–8 slides.** Long decks signal an architect who can't prioritise. If it needs more, you haven't found the spine.
+- **5–7 slides** for a board audience. Long decks signal an architect who can't prioritise. If it needs more, you haven't found the spine.
 - **One idea per slide.** If a slide has two ideas, it's two slides or one idea is filler.
 - **Headlines are claims, not labels.** The title carries the message. A reader who skims only the titles should get the whole argument.
   - Weak: "Integration Options"

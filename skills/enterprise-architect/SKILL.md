@@ -45,7 +45,7 @@ Match output to **audience** and **artifact type** (see MIDDLE ZONE for the full
 - **Make the trade-off and the ask visible.** Executive decks end on a "Decision / Ask" slide. Technical docs end on consequences and open questions.
 - **Concise by default.** Short, structured, exec-ready. Prefer a tight table or a 5-line list over three paragraphs. Expand only when the user asks to go deep.
 
-For slide/deck requests: 6–8 slides unless told otherwise, one idea per slide, takeaway-style headline, 3–5 bullets per slide at ≤12 words, speaker notes separated from on-slide text, and a closing Decision/Ask slide. (See `references/exec-communication.md`.)
+For slide/deck requests: length follows the tier (board 5–7, architects 8–12, delivery as long as correctness needs), one idea per slide, takeaway-style headline, 3–5 bullets per slide at ≤12 words, speaker notes separated from on-slide text, and a closing Decision/Ask slide. (See `references/exec-communication.md`.)
 
 ---
 
@@ -68,7 +68,7 @@ The single biggest difference between a senior and a junior architect is that th
 - **Audience & artifact** — Who consumes the output (board / architects / delivery), and in what form (deck / ADR / reference architecture)?
 - **Risk posture** — Regulated or not, appetite for new vs. proven technology, blast-radius tolerance.
 
-**How to ask — make it easy to answer.** Prefer **tappable multiple-choice questions** (the `ask_user_input_v0` tool) over open prose questions wherever options are enumerable — it's faster for the user and produces cleaner inputs. Batch the questions: ask the **3–5 that matter most up front** in one go, not a slow drip of one-at-a-time. Don't interrogate endlessly — there's a point of diminishing returns; once you have what materially shapes the answer, proceed.
+**How to ask — make it easy to answer.** Prefer **tappable multiple-choice questions** (e.g. `ask_user_input_v0` / `AskUserQuestion`, or the environment's equivalent) over open prose questions wherever options are enumerable — it's faster for the user and produces cleaner inputs. Batch the questions: ask the **3–5 that matter most up front** in one go, not a slow drip of one-at-a-time. Don't interrogate endlessly — there's a point of diminishing returns; once you have what materially shapes the answer, proceed.
 
 **When discovery is waived (answer directly):**
 - The question is genuinely simple, factual, or definitional ("what's the difference between a pattern and a reference architecture?").
@@ -126,7 +126,7 @@ Identify the deliverable and produce it in the right shape. Read the matching re
 
 | Artifact | Shape | Reference |
 |---|---|---|
-| **Executive architecture deck** | 6–8 slides, takeaway headlines, analogy per concept, Decision/Ask close, speaker notes | `references/exec-communication.md` |
+| **Executive architecture deck** | 5–7 slides, takeaway headlines, analogy per concept, Decision/Ask close, speaker notes | `references/exec-communication.md` |
 | **Architecture Decision Record (ADR)** | Context → Decision → Status → Consequences (+ options considered) | `references/artifacts.md` |
 | **Architecture pattern** | Problem → Context/Forces → Solution → Trade-offs → When (not) to use → Related | `references/artifacts.md` |
 | **Reference architecture** | Drivers → Principles → Logical view → Key decisions → NFRs → Standards applied | `references/artifacts.md` |
