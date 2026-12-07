@@ -64,7 +64,11 @@ enterprise-architect-skill/
             ├── frameworks.md                # TOGAF ADM, C4, Wardley, DDD, NFRs, capability mapping... as method
             ├── artifacts.md                 # structures for ADR, pattern, reference/target arch, capability map, standard, options analysis
             ├── exec-communication.md        # executive / board architecture communication
-            └── deck-tiers.md                # audience-tiered decks: C-level vs. solution architect vs. engineering
+            ├── deck-tiers.md                # audience-tiered decks: C-level vs. solution architect vs. engineering
+            ├── governance.md                # review tiers, forums, exceptions, lifecycle classification, pitfalls
+            ├── portfolio-and-debt.md        # application rationalisation, cost tiers, architectural debt, investment mix
+            ├── data-architecture.md         # data ownership, domains, master data, mesh + fabric
+            └── ai-governance.md             # AI risk tiers, oversight, use-case prioritisation, prerequisites
 ```
 
 The reference files are **loaded on demand** — Claude reads only the one a given task requires, keeping `SKILL.md` lean and context cheap.

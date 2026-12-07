@@ -18,7 +18,7 @@ If a slide doesn't help answer one of those, it doesn't belong in an executive d
 
 ## Deck construction rules
 
-- **6–8 slides.** Long decks signal an architect who can't prioritise. If it needs more, you haven't found the spine.
+- **5–7 slides** for a board audience. Long decks signal an architect who can't prioritise. If it needs more, you haven't found the spine.
 - **One idea per slide.** If a slide has two ideas, it's two slides or one idea is filler.
 - **Headlines are claims, not labels.** The title carries the message. A reader who skims only the titles should get the whole argument.
   - Weak: "Integration Options"
@@ -51,6 +51,21 @@ For a *target architecture* narrative, the spine is often: Where we are → Wher
 - **Confident, not hedged.** Executives fund conviction. Give the recommendation plainly, then defend it. "I recommend X because Y" — not "there are several options, each with merits."
 - **Lead with the answer.** No build-up. The first slide and the first sentence carry the conclusion; the rest is justification.
 - **Make the trade-off visible, not hidden.** Naming what you're giving up builds trust and pre-empts the "but what about—" objection. Hiding it gets you caught.
+
+---
+
+## Money lands in four dimensions, against a counterfactual
+
+Architecture is financial management of technology assets. Translate every outcome into one or more of:
+
+| Dimension | Reads as |
+|---|---|
+| **Revenue acceleration** | Faster to market, more to capture |
+| **Cost reduction** | Less to run, less to change |
+| **Cost avoidance** | Investment protection — duplicate or wasted spend prevented |
+| **Risk reduction** | Probability × impact, before vs. after |
+
+Then answer five questions in order: **what** we are doing, **why** it matters, **how much** it is worth (a range, stated assumptions), **when** it pays back, and **compared to what** — the do-nothing case. "Compared to what?" is the question a finance leader always asks. Use their language ("accumulated maintenance liability", not "technical debt"), lead with the number, and tie to commitments they already hold.
 
 ---
 

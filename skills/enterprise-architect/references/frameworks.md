@@ -108,6 +108,36 @@ A 6×6 matrix: interrogatives (**What, How, Where, Who, When, Why**) × perspect
 
 ---
 
+## Operating model — decide standardisation and integration before designing
+
+Two questions define it: how standardised are processes across units, and how integrated is the data? Four types follow: **unification** (both high), **coordination** (shared data, local processes), **replication** (same processes, separate data), **diversification** (neither). It is the most stable strategic decision; the architecture follows it.
+
+**The unification trap:** designing every capability for unification because it has the lowest cost. Check the business actually needs it. The model is weak for platform and ecosystem businesses.
+
+## Pace layering — differentiate by strategic intent
+
+| Layer | Optimise for | Architecture implication |
+|---|---|---|
+| **Standard** | Cost, quality, maintainability | Preferred technology, shared services |
+| **Differentiating** | Speed and edge, sustainably | Custom or specialist platforms where justified |
+| **Innovative** | Time to market | Unproven technology acceptable |
+
+Tag the capability map with layers. Wardley maps component evolution; pace layers capture intent and speed of change — use both.
+
+## CSVLOD — a taxonomy for choosing artifacts
+
+| | Business-focused | IT-focused |
+|---|---|---|
+| **Rules** | Considerations (principles, policies) | Standards (reference models, guidelines, patterns) |
+| **Structures** | Visions (capability model, roadmap, target state) | Landscapes (diagrams, inventories, system portfolios) |
+| **Changes** | Outlines (solution overview, options assessment) | Designs (solution design) |
+
+Decision artifacts are built collaboratively and their process matters most; fact artifacts (most landscapes) are built by architects and the document matters most. Practising organisations use a pragmatic 10–15 artifacts, not a framework's full deliverable set — another reason to use frameworks as lenses. Use the six names to fix boundary confusion (an "outline" is not a "design").
+
+## Maturity — diagnose the stage before prescribing
+
+Typical progression: silos → standardised technology → optimised core → business modularity. Stages aren't skipped. A counter-view measures maturity per process (strategic planning, initiative delivery, technology optimisation) rather than overall — ask which are actually running well. Both views are simplifications; the stages predate cloud.
+
 ## ArchiMate — formal modelling notation
 
 When a rigorous, tool-backed, layered model is genuinely required (large transformation, regulatory traceability), ArchiMate provides standard notation across Business, Application, and Technology layers with defined relationships. Most of the time a C4 diagram plus prose is faster and clearer; reach for ArchiMate only when formal modelling is the requirement, not the default.
