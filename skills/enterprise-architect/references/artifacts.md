@@ -190,13 +190,18 @@ The business / risk / quality reason. Why this rule exists.
 What teams must now do differently. The cost of compliance.
 
 ## Compliance Measure
-How adoption/conformance is *verified* (automated check, gate, audit).
-Without this, it's aspiration, not a standard.
+How adoption/conformance is *verified* (gate at intake, automated check,
+audit) and which outcome it tracks (deviation rate, exception trend,
+adoption). Without this, it's aspiration, not a standard.
 
 ## Exceptions
 The sanctioned path to deviate (who approves, on what grounds, for how
-long). Standards without exception paths get bypassed silently.
+long). Time-bound entries in an exception register; expiry escalates.
+Standards without exception paths get bypassed silently.
 ```
+
+Technology standards can use a status per technology: Proposed / Preferred /
+Supported (justified by ADR) / Unacceptable (see `references/governance.md`).
 
 Good architecture **principles** are durable and trade-off-aware, e.g. "Buy before build," "Secure by design," "Data is an asset with a single owner," "Design for failure," "Standardise to simplify, vary only where it differentiates."
 
