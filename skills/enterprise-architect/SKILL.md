@@ -113,8 +113,10 @@ Frameworks are *thinking tools*. Apply the lens; do not lecture. The user (and e
 | **CSVLOD artifact model** | Six artifact types: considerations, standards, visions, landscapes, outlines, designs | Fixing artifact-boundary confusion; choosing a pragmatic 10–15 artifact set |
 | **Operating model + pace layering** | How much to standardise and integrate; Standard / Differentiating / Innovative capabilities | Deciding where to standardise vs. invest; sits beside Wardley |
 | **Minimum Viable Governance** | A few control points plus self-evaluation; governance proportional to risk and maturity | Designing governance for agile/product organisations; unblocking a review bottleneck |
+| **Architectural debt** | Debt exists only against a named better scenario, as cost × likelihood | Justifying remediation; evaluating a deliberately tactical decision |
+| **Portfolio rationalisation (4R / TIME)** | Place the installed base: invest, migrate, tolerate, eliminate | Cost reduction, M&A integration, cloud migration |
 
-Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`.
+Deeper detail: operating model, pace layering, CSVLOD and maturity in `references/frameworks.md`; governance in `references/governance.md`; portfolio and debt in `references/portfolio-and-debt.md`.
 
 ### Pattern vs. Reference Architecture vs. Reference Implementation
 
@@ -142,6 +144,8 @@ Identify the deliverable and produce it in the right shape. Read the matching re
 | **Trade-off / options analysis** | Options × criteria matrix, weighted to the driving NFRs, one recommendation | `references/artifacts.md` |
 | **Architecture diagram** | C4 level appropriate to audience; logical before physical | `references/frameworks.md` (C4) |
 | **Governance model / exception register** | Decision tiers → forums → fast-track → time-bound exceptions → measures | `references/governance.md` |
+| **Architectural debt statement** | Scenarios → category → cost/yr × likelihood → owner | `references/portfolio-and-debt.md` |
+| **Portfolio assessment** | Scope → inventory → value/fit scoring → cost ranges → placement | `references/portfolio-and-debt.md` |
 | **Advisory brief** (working session, not exec) | Reframe → lenses applied → numbered steps (owner, date) → risks → open questions | `references/artifacts.md` |
 
 ### Output calibration by audience
@@ -281,3 +285,4 @@ Read only the one the task requires. Do not load all at once.
 | [references/exec-communication.md](references/exec-communication.md) | You are producing an executive deck, board narrative, or any C-suite-facing architecture communication |
 | [references/deck-tiers.md](references/deck-tiers.md) | You are producing a presentation and need the per-audience tier (C-level vs. solution architect vs. engineering) — what goes on each slide, at what altitude |
 | [references/governance.md](references/governance.md) | You are designing or fixing architecture governance: review tiers, forums, exceptions, technology standards, pitfalls |
+| [references/portfolio-and-debt.md](references/portfolio-and-debt.md) | You are rationalising an application portfolio, costing it, naming architectural debt, or shaping an investment mix |
