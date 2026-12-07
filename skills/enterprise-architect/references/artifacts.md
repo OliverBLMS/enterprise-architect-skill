@@ -34,6 +34,10 @@ Follow-ons: what now needs to happen / what this commits us to.
 
 **Rule:** an ADR with no negative consequences is incomplete. The value is in recording the trade-off so future architects understand *why*, not just *what*.
 
+**Compact form (team-level):** *In the context of [use case], facing [concern], we decided for [option] and neglected [others], to achieve [quality], accepting [downside], because [rationale].*
+
+Add to organisation-level ADRs: a **Financial impact** line (direction and the do-nothing counterfactual) and **Debt incurred** where the decision is deliberately tactical. A deliberate deviation from a standard is itself an ADR; unrecorded deviations are a governance failure.
+
 ---
 
 ## Architecture Pattern
@@ -124,6 +128,13 @@ As-Is to To-Be. Group into themes.
 Sequenced — Now / Next / Later — ordered by dependency and value, not
 by ease. Identify transition states (the architecture doesn't have to be
 valid only at the endpoints). Strangler-fig over big-bang where possible.
+Model three states, with detail falling as the horizon lengthens:
+As-Is (detailed) → Planned (committed, near-term, scenarios allowed) →
+To-Be (3–5 year guiderails, not commitments). Run multiple tracks with
+known uncertainties explicit — a single-track roadmap misleads. Build the
+foundation one project at a time: each project reuses it and adds to it.
+Include the migration bubble (parallel-run cost) and any prerequisites
+(governance, data) that must exist first.
 
 ## Risks & Dependencies
 The things that could derail this and what de-risks them.
@@ -146,7 +157,14 @@ Overlay two signals per capability:
 - Maturity (e.g. 1–5 or Low/Med/High)
 - Strategic importance (Low/Med/High)
 
-Heat: High-importance + Low-maturity = invest here first.
+- Pace layer (Standard / Differentiating / Innovative) — sets the investment
+  logic; don't classify everything Standard to minimise cost.
+- Fitness (Under-fit / Fit / Over-fit) across People, Process, Information,
+  Technology — shows where the gap actually sits.
+
+Heat: High-importance + Low-maturity = invest here first (read it through the
+pace layer: low maturity in a Standard capability may only need buying).
+Build the map with business leaders, not for them.
 Flag: same capability delivered by multiple systems = duplication.
 Gap: a needed capability with no owning system.
 ```
@@ -195,6 +213,8 @@ The core EA deliverable: a decision, defended.
 The 2–3 NFRs that dominate THIS decision (weight them — they are not equal).
 
 ## Options
+Always include do-nothing as the counterfactual. Where the criteria are
+value judgements, have the business set the weights, not the architect.
 For each option (2–4 total):
 - What it is (briefly)
 - What it optimises
@@ -212,4 +232,33 @@ ONE option. The reasoning. The conditions under which you'd choose
 differently (what would tip it).
 ```
 
-**The one rule that matters:** end with a recommendation, not a matrix. The matrix is the working; the recommendation is the job.
+**The one rule that matters:** end with a recommendation, not a matrix. The matrix is the working; the recommendation is the job. The recommendation may be a classification (preferred / supported / unacceptable per tier) or "close this named gap first" — still one clear answer.
+
+---
+
+## Advisory Brief (working session, not an executive artifact)
+
+For preparing a meeting or a work item, where the reader is a practitioner. Dense and tabular; claim-style headings still apply.
+
+```
+# Brief: [work item]
+
+## Reframe
+The real problem in one or two lines (often a mixed-up artifact or layer).
+
+## Lenses applied
+Each framework or concept → what it gives *this* case (applied, not summarised).
+
+## Steps
+Numbered, concrete: named artifact, owner, date, SLA, template where useful.
+Sequence dependent items: first / parallel / coordinate.
+
+## Risks and watch-outs
+Mostly human and organisational: gaming, capacity, decay, exception abuse.
+
+## Open questions
+Each with a named owner, a date and an answer format. Quantify before the
+conversation (volumes, capacity), not during.
+```
+
+Keep client-specific detail out of reusable artifacts.

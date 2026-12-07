@@ -32,11 +32,11 @@ Spine (5–7 slides):
 2. **The cost of today** — what the current state costs in money / risk / time. Quantify, even roughly.
 3. **The options** — 2–3 directions as outcomes, one line each: what each buys, what each risks.
 4. **The recommendation** — one direction, the business case in a sentence. *The slide everything builds to.*
-5. **Investment & horizon** — cost direction (not a precise figure), now/next/later, when value lands.
+5. **Investment & horizon** — cost as a range with a stated baseline (not a precise figure), set against the do-nothing counterfactual; now/next/later; when value lands.
 6. **Risk — both ways** — risk of acting AND risk of not acting, with mitigations.
 7. **Decision / Ask** — the exact decision in front of the room.
 
-Rules: headlines are claims. No component diagrams — a single value or capability picture at most. Every acronym translated. Confident recommendation, not a menu. Clarity over precision: "roughly 40% cheaper" beats "39.7%."
+Rules: headlines are claims. No component diagrams — a single value or capability picture at most (a one-page "core diagram" of core processes, shared data, linking technology and key customers works well). Close with an action / owner / by-when table. Every acronym translated. Confident recommendation, not a menu. Clarity over precision: "roughly 40% cheaper" beats "39.7%."
 
 What gets cut vs. the architect deck: the entire technical design, the NFR matrix, the pattern names, the sequencing detail. They trust you for that — your job here is the *case*, not the *blueprint*.
 

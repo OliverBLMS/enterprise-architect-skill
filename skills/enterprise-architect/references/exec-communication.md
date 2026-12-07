@@ -54,6 +54,21 @@ For a *target architecture* narrative, the spine is often: Where we are → Wher
 
 ---
 
+## Money lands in four dimensions, against a counterfactual
+
+Architecture is financial management of technology assets. Translate every outcome into one or more of:
+
+| Dimension | Reads as |
+|---|---|
+| **Revenue acceleration** | Faster to market, more to capture |
+| **Cost reduction** | Less to run, less to change |
+| **Cost avoidance** | Investment protection — duplicate or wasted spend prevented |
+| **Risk reduction** | Probability × impact, before vs. after |
+
+Then answer five questions in order: **what** we are doing, **why** it matters, **how much** it is worth (a range, stated assumptions), **when** it pays back, and **compared to what** — the do-nothing case. "Compared to what?" is the question a finance leader always asks. Use their language ("accumulated maintenance liability", not "technical debt"), lead with the number, and tie to commitments they already hold.
+
+---
+
 ## Common executive-deck failure modes
 
 - **The architecture-tour deck** — slides full of components and arrows, no decision. Executives don't care how it works; they care what it means and what you need.
